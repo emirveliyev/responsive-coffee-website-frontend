@@ -23,7 +23,7 @@
 ## Превью
 
 ### 
-![Главная](src/public/hero.png)
+![Главная](static/public/hero.png)
 
 ### 
 ![О нас](static/public/about-us.png)
